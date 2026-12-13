@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetCare | Inicio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <span class="eyebrow">Cuidado confiable para tus mascotas</span>
+        <h1>Encuentra el mejor cuidado para tu mejor amigo.</h1>
+        <p>Conecta con proveedores de confianza para el cuidado de tu perro o gato. Encuentra servicios cerca de ti, en un solo lugar.</p>
+        <a class="btn btn-primary" href="categorias.html">Explorar servicios</a>
+      </div>
+
+      <div class="hero-art">
+        <div class="paw">🐾</div>
+        <div class="pet-emoji">🐶</div>
+        <span>Su bienestar es nuestra prioridad</span>
+      </div>
+    </section>
+
+    <section class="container search-panel">
+      <div class="field">
+        <label for="home-category">¿Qué servicio necesitas?</label>
+        <select id="home-category">
+          <option value="">Selecciona una categoría</option>
+          <option>Veterinaria</option>
+          <option>Peluquería y baño</option>
+          <option>Paseadores</option>
+          <option>Cuidado temporal</option>
+          <option>Adiestramiento</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="home-location">Ubicación</label>
+        <input id="home-location" placeholder="Ciudad o zona">
+      </div>
+
+      <button class="btn btn-primary" id="home-search">
+        Buscar servicios
+      </button>
+    </section>
+
+    <section class="container section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Nuestros servicios</span>
+          <h2>Explora nuestras categorías</h2>
+        </div>
+        <a href="categorias.html" class="text-link">Ver todas →</a>
+      </div>
+
+      <div class="category-grid">
+        <a class="category-card" href="proveedores.html?categoria=Veterinaria">
+          <span class="category-icon">✚</span>
+          <h3>Veterinaria</h3>
+          <p>Consultas y atención para su salud.</p>
+        </a>
+
+        <a class="category-card" href="proveedores.html?categoria=Peluquería%20y%20baño">
+          <span class="category-icon">✂</span>
+          <h3>Peluquería y baño</h3>
+          <p>Higiene, belleza y bienestar.</p>
+        </a>
+
+        <a class="category-card" href="proveedores.html?categoria=Paseadores">
+          <span class="category-icon">♧</span>
+          <h3>Paseadores</h3>
+          <p>Paseos seguros y divertidos.</p>
+        </a>
+
+        <a class="category-card" href="proveedores.html?categoria=Cuidado%20temporal">
+          <span class="category-icon">⌂</span>
+          <h3>Cuidado temporal</h3>
+          <p>Personas que cuidan cuando no estás.</p>
+        </a>
+
+        <a class="category-card" href="proveedores.html?categoria=Adiestramiento">
+          <span class="category-icon">♡</span>
+          <h3>Adiestramiento</h3>
+          <p>Aprendizaje y hábitos positivos.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Recomendados</span>
+          <h2>Proveedores destacados</h2>
+        </div>
+        <a href="proveedores.html" class="text-link">Ver proveedores →</a>
+      </div>
+      <div class="provider-grid" id="featured-providers"></div>
+    </section>
+
+    <section class="container callout">
+      <div>
+        <h2>El cuidado que necesita, más cerca.</h2>
+        <p>Encuentra opciones, compara información y envía tu solicitud fácilmente.</p>
+      </div>
+      <a href="registro.html" class="btn btn-light">Crear cuenta</a>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

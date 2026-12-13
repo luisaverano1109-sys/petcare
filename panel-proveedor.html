@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel proveedor | PetCare</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <main class="container page-main">
+    <span class="eyebrow">Espacio de trabajo</span>
+    <h1>Panel del proveedor.</h1>
+    <p class="muted">Administra la información y revisa las solicitudes recibidas. Datos demostrativos.</p>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span>Solicitudes nuevas</span>
+        <strong id="new-count">0</strong>
+      </div>
+      <div class="stat-card">
+        <span>Servicios publicados</span>
+        <strong>3</strong>
+      </div>
+      <div class="stat-card">
+        <span>Perfil</span>
+        <strong>Activo</strong>
+      </div>
+    </div>
+
+    <section class="panel">
+      <h2>Solicitudes recientes</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Mascota</th>
+              <th>Servicio</th>
+              <th>Fecha</th>
+              <th>Estado</th>
+            </tr>
+          </thead>
+          <tbody id="provider-requests"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Mis servicios</h2>
+      <div class="service-row"><span>Consulta general</span><b>$65.000</b></div>
+      <div class="service-row"><span>Vacunación</span><b>$45.000</b></div>
+      <div class="service-row"><span>Control preventivo</span><b>$50.000</b></div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
